@@ -1,0 +1,344 @@
+/* ═══════════════════════════════════════════
+   PORTFOLIO — Print Stylesheet (PDF Export)
+   Use Ctrl+P → Save as PDF
+   ═══════════════════════════════════════════ */
+
+@media print {
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #1a1a1a !important;
+    font-size: 10pt !important;
+    line-height: 1.5 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body::before {
+    display: none !important;
+  }
+
+  .navbar,
+  .nav-toggle,
+  .scroll-indicator {
+    display: none !important;
+  }
+
+  body::after {
+    display: none !important;
+  }
+
+  .hero::before,
+  .hero::after {
+    display: none !important;
+  }
+
+  .card::before {
+    display: none !important;
+  }
+
+  .container {
+    max-width: 100% !important;
+    padding: 0 0.5in !important;
+  }
+
+  section {
+    padding: 0.75rem 0 !important;
+    page-break-inside: avoid;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: auto !important;
+    padding: 0 0 0.5rem !important;
+  }
+
+  .hero-badge {
+    display: none !important;
+  }
+
+  .hero h1 {
+    font-size: 20pt !important;
+    color: #1a1a1a !important;
+    -webkit-text-fill-color: #1a1a1a !important;
+  }
+
+  .hero h1 .gradient-text {
+    -webkit-text-fill-color: #1a3c6e !important;
+    color: #1a3c6e !important;
+  }
+
+  .hero-title-sub {
+    font-size: 11pt !important;
+    color: #555 !important;
+  }
+
+  .hero-summary {
+    font-size: 9pt !important;
+    color: #333 !important;
+  }
+
+  .hero-contacts {
+    gap: 0.4rem !important;
+  }
+
+  .hero-contact-item {
+    background: none !important;
+    border: 1px solid #ddd !important;
+    padding: 0.25rem 0.6rem !important;
+    font-size: 8pt !important;
+    color: #333 !important;
+    backdrop-filter: none !important;
+  }
+
+  .hero-contact-item svg {
+    color: #1a3c6e !important;
+  }
+
+  /* Section Headers */
+  .section-label {
+    color: #1a3c6e !important;
+    font-size: 7pt !important;
+  }
+
+  .section-title {
+    font-size: 14pt !important;
+    color: #1a1a1a !important;
+  }
+
+  .section-divider {
+    background: #1a3c6e !important;
+    height: 2px !important;
+  }
+
+  /* Cards */
+  .card,
+  .cert-card,
+  .training-card,
+  .project-card,
+  .presentation-card,
+  .skill-category {
+    background: #fafafa !important;
+    border: 1px solid #e0e0e0 !important;
+    backdrop-filter: none !important;
+    box-shadow: none !important;
+    transform: none !important;
+    padding: 0.75rem !important;
+  }
+
+  /* Text Colors */
+  .text-primary,
+  .edu-degree,
+  .exp-role,
+  .training-name,
+  .project-name,
+  .presentation-title,
+  .cert-name,
+  .soft-skill-name,
+  .lang-name,
+  .thm-path-name,
+  .prog-name {
+    color: #1a1a1a !important;
+  }
+
+  .text-secondary,
+  .edu-university,
+  .edu-bullets li,
+  .exp-bullets li,
+  .training-bullets li,
+  .project-desc li,
+  .presentation-bullets li,
+  .training-desc,
+  .hero-summary,
+  .coursework,
+  .interest-item {
+    color: #333 !important;
+  }
+
+  .text-muted,
+  .edu-date,
+  .exp-date,
+  .training-meta,
+  .project-context,
+  .presentation-venue,
+  .cert-org,
+  .soft-skill-desc,
+  .lang-level,
+  .prog-level {
+    color: #666 !important;
+  }
+
+  /* Accent Colors */
+  .edu-project-title,
+  .skill-cat-title,
+  .exp-company,
+  .edu-bullets li::before,
+  .exp-bullets li::before,
+  .training-bullets li::before,
+  .project-desc li::before,
+  .presentation-bullets li::before {
+    color: #1a3c6e !important;
+  }
+
+  .tech-tag {
+    background: #f0f0f0 !important;
+    border: 1px solid #ccc !important;
+    color: #555 !important;
+  }
+
+  .grade-badge,
+  .cert-status.earned {
+    background: #e8f5e9 !important;
+    color: #2e7d32 !important;
+  }
+
+  .cert-status.progress {
+    background: #fff3e0 !important;
+    color: #e65100 !important;
+  }
+
+  /* Gradient line */
+  .edu-card::before,
+  .training-card::before {
+    background: #1a3c6e !important;
+  }
+
+  /* Timeline */
+  .timeline::before {
+    background: #ccc !important;
+  }
+
+  .timeline-item::before {
+    border-color: #1a3c6e !important;
+    background: #fff !important;
+  }
+
+  .timeline-item.active::before {
+    background: #1a3c6e !important;
+  }
+
+  /* Proficiency bars */
+  .prog-bar {
+    background: #e0e0e0 !important;
+  }
+
+  .prog-bar-fill {
+    background: #1a3c6e !important;
+  }
+
+  /* Skills */
+  .skill-item {
+    background: #f5f5f5 !important;
+    border: 1px solid #ddd !important;
+    color: #333 !important;
+  }
+
+  /* Soft skills */
+  .soft-skill {
+    background: #fafafa !important;
+    border: 1px solid #e0e0e0 !important;
+  }
+
+  /* THM grid */
+  .thm-path {
+    background: #fafafa !important;
+    border: 1px solid #e0e0e0 !important;
+  }
+
+  /* Lang */
+  .lang-item {
+    border-color: #e0e0e0 !important;
+  }
+
+  /* Footer */
+  .footer {
+    border-color: #e0e0e0 !important;
+  }
+
+  .footer-text,
+  .footer-refs {
+    color: #666 !important;
+  }
+
+  /* Cert icon backgrounds */
+  .cert-icon.earned {
+    background: #e8f5e9 !important;
+    color: #2e7d32 !important;
+  }
+
+  .cert-icon.progress {
+    background: #fff3e0 !important;
+    color: #e65100 !important;
+  }
+
+  .project-icon {
+    background: #e3f2fd !important;
+  }
+
+  /* Page breaks */
+  .section-header {
+    page-break-after: avoid;
+  }
+
+  .card,
+  .timeline-item {
+    page-break-inside: avoid;
+  }
+
+  /* Animations */
+  .fade-in {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* Links */
+  a {
+    color: #1a3c6e !important;
+    text-decoration: none !important;
+  }
+
+  /* ىىىىىىىىىىىىىىىىىىىىىىىىىىىىىىىىىىىىىىى */
+
+  @media print {
+
+    /* 1. إجبار المتصفح على طباعة كل الألوان بدقة */
+    * {
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    /* 2. إجبار لون الخلفية الأساسي الكحلي الداكن (بدلاً من المتغيرات لتجنب الأخطاء) */
+    body {
+      background-color: #1e2130 !important;
+    }
+
+    /* 3. استعادة الإضاءة الدائرية (Glow) */
+    body::before {
+      content: '' !important;
+      background:
+        radial-gradient(ellipse at 20% 50%, rgba(79, 195, 247, 0.04) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 20%, rgba(124, 77, 255, 0.04) 0%, transparent 50%),
+        radial-gradient(ellipse at 50% 80%, rgba(79, 195, 247, 0.03) 0%, transparent 50%) !important;
+      position: fixed !important;
+    }
+
+    /* 4. استعادة النمط الشبكي (Cyber Grid) */
+    body::after {
+      content: '' !important;
+      background-image:
+        linear-gradient(rgba(79, 195, 247, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(79, 195, 247, 0.03) 1px, transparent 1px) !important;
+      background-size: 60px 60px !important;
+      position: fixed !important;
+    }
+  }
+
+
+}

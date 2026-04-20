@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abd Al-Rahman Ziad Jodeh — Cybersecurity Professional Portfolio. BSc in Information and Cyber Security. SOC Operations, Penetration Testing, GRC, and more.">
+  <title>Abd Al-Rahman Jodeh — Cybersecurity Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="print.css">
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <img src="Photo.jpg" alt="Abd Al-Rahman Jodeh" class="nav-logo-img">
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#presentations">Talks</a></li>
+      </ul>
+      <div class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="about">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-top">
+          <div class="hero-text">
+            <div class="hero-badge">
+              <span class="pulse"></span>
+              Open to Opportunities
+            </div>
+
+            <h1>
+              Abd Al-Rahman<br>
+              <span class="gradient-text">Ziad Jodeh</span>
+            </h1>
+            <p class="hero-title-sub">Cybersecurity Professional · BSc Information &amp; Cyber Security</p>
+          </div>
+
+          <div class="hero-photo-wrapper">
+            <img src="Photo.jpg" alt="Abd Al-Rahman Ziad Jodeh" class="hero-photo">
+          </div>
+        </div>
+
+        <p class="hero-summary">
+          Detail-oriented and self-driven Cybersecurity fresh graduate with a methodical approach to learning, building expertise from foundational concepts upward. Combines strong knowledge in network security, SOC operations, GRC/compliance, and penetration testing with extensive hands-on experience through TryHackMe labs and self-directed study. Possesses exceptional technical troubleshooting capabilities spanning hardware diagnostics, OS configuration, and software optimization. Demonstrated strong report writing and documentation skills, with meticulous attention to detail. Proven ability to lead teams and deliver high-quality results. Seeking a Junior SOC Analyst position to apply analytical, problem-solving, and documentation skills in a real-world security operations environment.
+        </p>
+
+        <div class="hero-contacts">
+          <a href="mailto:abd.alrahman.ziad.jodeh@gmail.com" class="hero-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg>
+            abd.alrahman.ziad.jodeh@gmail.com
+          </a>
+          <a href="tel:+962788897188" class="hero-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            +962 788 897 188
+          </a>
+          <a href="https://www.linkedin.com/in/abd-al-rahman-jodeh-8a4480306/" target="_blank" class="hero-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://tryhackme.com/p/AbdJodeh1" target="_blank" class="hero-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+            TryHackMe
+          </a>
+          <span class="hero-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Salt, Jordan
+          </span>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EDUCATION ═══ -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.657 2.686 3 6 3s6-1.343 6-3v-5"/></svg>
+          Education
+        </div>
+        <h2 class="section-title">Academic Background</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="card edu-card fade-in">
+        <div class="edu-degree">Bachelor of Science in Information and Cyber Security</div>
+        <div class="edu-university">Al-Balqa Applied University — Faculty of Artificial Intelligence</div>
+        <div class="edu-date">Graduated: January 2026</div>
+
+        <div class="edu-project">
+          <div class="edu-project-title">
+            🎓 Graduation Project: Log File Analysis — Intelligent Log File Analysis System
+            <span class="grade-badge">Grade: A</span>
+          </div>
+          <ul class="edu-bullets">
+            <li>Designed and developed an intelligent log file analysis system (lightweight SIEM tool) for cybersecurity monitoring and forensic investigation</li>
+            <li>Led a team of 4 through the full SDLC as Team Leader, managing documentation, system design, and implementation</li>
+            <li>Engineered automated threat detection using machine learning (OneClassSVM unsupervised anomaly detection) to identify brute-force attacks, credential stuffing, and unusual access patterns</li>
+            <li>Built a full-stack web application: Python/Flask backend, React.js/Next.js frontend, MongoDB database</li>
+            <li>Implemented JWT authentication with Role-Based Access Control (RBAC) and automated PDF security report generation</li>
+            <li>Developed multi-format log normalization (Windows, Linux, Web CSV, Syslog, Apache formats) using a dynamic parser strategy pattern</li>
+            <li>Created domain-specific behavioral features: burst rates, temporal analysis (after-hours activity), and IP classification (internal vs. external)</li>
+            <li>Performed functional testing, UI testing, admin panel testing, and security testing (SAST/DAST) with positive results</li>
+          </ul>
+          <div class="tech-tags">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Flask</span>
+            <span class="tech-tag">Flask-CORS</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">React.js</span>
+            <span class="tech-tag">Next.js</span>
+            <span class="tech-tag">Chart.js</span>
+            <span class="tech-tag">Recharts</span>
+            <span class="tech-tag">MongoDB</span>
+            <span class="tech-tag">Scikit-learn</span>
+            <span class="tech-tag">JWT</span>
+            <span class="tech-tag">ReportLab</span>
+            <span class="tech-tag">Git</span>
+          </div>
+        </div>
+
+        <div class="coursework">
+          <strong>Relevant Coursework:</strong> Network Security · Operating Systems · Cryptography · Ethical Hacking / Penetration Testing · Digital Forensics · Database Security &amp; Management · Programming (Python, Java, C) · Incident Response · Risk Management
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CERTIFICATIONS ═══ -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15l-2 5 2-1.5L14 20l-2-5z"/><circle cx="12" cy="8" r="7"/></svg>
+          Certifications
+        </div>
+        <h2 class="section-title">Professional Certifications</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="certs-grid fade-in">
+        <div class="card cert-card">
+          <div class="cert-icon earned">🛡️</div>
+          <div>
+            <div class="cert-name">Certified Red Team Analyst (CRTA)</div>
+            <div class="cert-org">Cyberwarfare Labs</div>
+            <div class="cert-status earned">Earned</div>
+          </div>
+        </div>
+        <div class="card cert-card">
+          <div class="cert-icon earned">🔒</div>
+          <div>
+            <div class="cert-name">Kaspersky KATA Platform &amp; EDR Expert Presales</div>
+            <div class="cert-org">Kaspersky</div>
+            <div class="cert-status earned">Earned</div>
+          </div>
+        </div>
+        <div class="card cert-card">
+          <div class="cert-icon progress">📋</div>
+          <div>
+            <div class="cert-name">CompTIA Security+</div>
+            <div class="cert-org">CompTIA</div>
+            <div class="cert-status progress">In Progress</div>
+          </div>
+        </div>
+        <div class="card cert-card">
+          <div class="cert-icon progress">💻</div>
+          <div>
+            <div class="cert-name">Certified Ethical Hacker (CEH)</div>
+            <div class="cert-org">EC-Council</div>
+            <div class="cert-status progress">In Progress</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROFESSIONAL TRAINING ═══ -->
+  <section id="training">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+          Professional Training
+        </div>
+        <h2 class="section-title">Training &amp; Learning Paths</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- NCSC Masar V3 -->
+      <div class="card training-card fade-in">
+        <div class="training-header">
+          <div class="training-name">NCSC Masar Training V3 — National Cyber Security Center (Jordan)</div>
+          <span class="training-meta">Jul 10 – Aug 19, 2025 · 200 Hours · Grade: A</span>
+        </div>
+        <p class="training-desc">Intensive cybersecurity training program covering the full offensive security lifecycle:</p>
+        <ul class="training-bullets">
+          <li>Ethical Hacking &amp; Practical Penetration Testing (scanning, enumeration, exploitation, password cracking)</li>
+          <li>Vulnerability Assessment &amp; Penetration Testing (VAPT) using Nmap, Nessus, Metasploit, WPScan, Gobuster</li>
+          <li>Advanced Web Application Security (PortSwigger Web Security Academy, Root-Me, bWAPP)</li>
+          <li>SOC Operations &amp; SIEM (Splunk)</li>
+          <li>Advanced Mobile Penetration Testing (Android)</li>
+          <li>Conducted a full black-box External Network VAPT engagement — identified 9 vulnerabilities (2 Critical, 3 High, 2 Medium, 2 Low), achieving root system compromise via SambaCry (CVE-2017-7494)</li>
+          <li>Authored a professional VAPT report with Executive Summary, Scope, Detailed Findings, Proof of Concept, and Remediation Recommendations</li>
+          <li>Developed an Integrity Checker as a capstone project</li>
+        </ul>
+      </div>
+
+      <!-- NCSC Nashama -->
+      <div class="card training-card fade-in">
+        <div class="training-header">
+          <div class="training-name">NCSC Nashama Al-Cyber 11 BootCamp — National Cyber Security Center (Jordan)</div>
+          <span class="training-meta cert-status progress">In Progress</span>
+        </div>
+      </div>
+
+      <!-- TryHackMe -->
+      <div class="card fade-in" style="padding: 1.75rem;">
+        <div class="training-name" style="margin-bottom: 1rem;">TryHackMe Learning Paths</div>
+        <div class="thm-grid">
+          <div class="thm-path">
+            <span class="thm-path-name">Pre Security</span>
+            <span class="cert-status earned">Completed</span>
+          </div>
+          <div class="thm-path">
+            <span class="thm-path-name">Cyber Security 101</span>
+            <span class="cert-status earned">Completed</span>
+          </div>
+          <div class="thm-path">
+            <span class="thm-path-name">Web Fundamentals</span>
+            <span class="cert-status earned">Completed</span>
+          </div>
+          <div class="thm-path">
+            <span class="thm-path-name">SOC Level 1</span>
+            <span class="cert-status progress">In Progress</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TECHNICAL SKILLS ═══ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          Technical Skills
+        </div>
+        <h2 class="section-title">Skills &amp; Tools</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Operating Systems -->
+        <div class="card skill-category fade-in">
+          <div class="skill-cat-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            Operating Systems
+          </div>
+          <div class="skill-items">
+            <span class="skill-item">Windows 10/11 (Advanced)</span>
+            <span class="skill-item">Kali Linux</span>
+          </div>
+        </div>
+
+        <!-- Networking -->
+        <div class="card skill-category fade-in">
+          <div class="skill-cat-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            Networking &amp; Protocols
+          </div>
+          <div class="skill-items">
+            <span class="skill-item">TCP/IP</span>
+            <span class="skill-item">DNS</span>
+            <span class="skill-item">DHCP</span>
+            <span class="skill-item">HTTP/HTTPS</span>
+            <span class="skill-item">ARP</span>
+            <span class="skill-item">ICMP</span>
+            <span class="skill-item">SSH</span>
+            <span class="skill-item">LDAP</span>
+            <span class="skill-item">Kerberos</span>
+            <span class="skill-item">VPN</span>
+            <span class="skill-item">Subnetting</span>
+            <span class="skill-item">Firewalls</span>
+            <span class="skill-item">NAT</span>
+            <span class="skill-item">SMTP</span>
+            <span class="skill-item">POP3</span>
+            <span class="skill-item">IMAP</span>
+          </div>
+        </div>
+
+        <!-- Penetration Testing Tools -->
+        <div class="card skill-category fade-in">
+          <div class="skill-cat-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Penetration Testing Tools
+          </div>
+          <div class="skill-items">
+            <span class="skill-item">Nmap</span>
+            <span class="skill-item">Metasploit</span>
+            <span class="skill-item">Burp Suite</span>
+            <span class="skill-item">Sqlmap</span>
+            <span class="skill-item">WPScan</span>
+            <span class="skill-item">Hydra</span>
+            <span class="skill-item">John the Ripper</span>
+            <span class="skill-item">Hashcat</span>
+            <span class="skill-item">Gobuster</span>
+            <span class="skill-item">Smbclient</span>
+            <span class="skill-item">Enum4linux</span>
+            <span class="skill-item">NsLookup</span>
+            <span class="skill-item">Yersinia</span>
+          </div>
+        </div>
+
+        <!-- SIEM, Forensics, Network Analysis -->
+        <div class="card skill-category fade-in">
+          <div class="skill-cat-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            SIEM · Forensics · Analysis
+          </div>
+          <div class="skill-items">
+            <span class="skill-item">Splunk</span>
+            <span class="skill-item">Wireshark</span>
+            <span class="skill-item">Cisco Packet Tracer</span>
+            <span class="skill-item">FTK Imager</span>
+            <span class="skill-item">Autopsy</span>
+            <span class="skill-item">Tenable Nessus</span>
+          </div>
+        </div>
+
+        <!-- Programming -->
+        <div class="card skill-category fade-in">
+          <div class="skill-cat-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Programming &amp; Scripting
+          </div>
+          <div class="prog-list">
+            <div class="prog-item">
+              <div class="prog-header"><span class="prog-name">Python</span><span class="prog-level">Intermediate</span></div>
+              <div class="prog-bar"><div class="prog-bar-fill" data-width="65"></div></div>
+            </div>
+            <div class="prog-item">
+              <div class="prog-header"><span class="prog-name">SQL</span><span class="prog-level">Intermediate</span></div>
+              <div class="prog-bar"><div class="prog-bar-fill" data-width="60"></div></div>
+            </div>
+            <div class="prog-item">
+              <div class="prog-header"><span class="prog-name">Bash</span><span class="prog-level">Intermediate</span></div>
+              <div class="prog-bar"><div class="prog-bar-fill" data-width="55"></div></div>
+            </div>
+            <div class="prog-item">
+              <div class="prog-header"><span class="prog-name">HTML/CSS</span><span class="prog-level">Intermediate</span></div>
+              <div class="prog-bar"><div class="prog-bar-fill" data-width="60"></div></div>
+            </div>
+            <div class="prog-item">
+              <div class="prog-header"><span class="prog-name">JavaScript</span><span class="prog-level">Basic</span></div>
+              <div class="prog-bar"><div class="prog-bar-fill" data-width="35"></div></div>
+            </div>
+            <div class="prog-item">
+              <div class="prog-header"><span class="prog-name">PowerShell</span><span class="prog-level">Basic</span></div>
+              <div class="prog-bar"><div class="prog-bar-fill" data-width="30"></div></div>
+            </div>
+            <div class="prog-item">
+              <div class="prog-header"><span class="prog-name">Java</span><span class="prog-level">Basic</span></div>
+              <div class="prog-bar"><div class="prog-bar-fill" data-width="30"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frameworks -->
+        <div class="card skill-category fade-in">
+          <div class="skill-cat-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            Security Frameworks
+          </div>
+          <div class="skill-items">
+            <span class="skill-item">MITRE ATT&amp;CK</span>
+            <span class="skill-item">Cyber Kill Chain</span>
+            <span class="skill-item">OWASP Top 10</span>
+            <span class="skill-item">OWASP Threat Dragon</span>
+            <span class="skill-item">STRIDE</span>
+            <span class="skill-item">NIST</span>
+            <span class="skill-item">ISO 27001</span>
+            <span class="skill-item">PCI-DSS</span>
+          </div>
+        </div>
+
+        <!-- Hardening -->
+        <div class="card skill-category fade-in">
+          <div class="skill-cat-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            Security Hardening
+          </div>
+          <div class="skill-items">
+            <span class="skill-item">Secure Configuration</span>
+            <span class="skill-item">Access Control</span>
+            <span class="skill-item">Application Hardening</span>
+            <span class="skill-item">MFA</span>
+            <span class="skill-item">Privilege Restriction</span>
+            <span class="skill-item">Malware Protection</span>
+          </div>
+        </div>
+
+        <!-- Cloud & Other -->
+        <div class="card skill-category fade-in">
+          <div class="skill-cat-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 109 20h9a5 5 0 000-10z"/></svg>
+            Cloud · Virtualization · Other
+          </div>
+          <div class="skill-items">
+            <span class="skill-item">VMware</span>
+            <span class="skill-item">VirtualBox</span>
+            <span class="skill-item">Docker</span>
+            <span class="skill-item">WSL</span>
+            <span class="skill-item">Active Directory</span>
+            <span class="skill-item">Group Policy</span>
+            <span class="skill-item">MS Office Suite</span>
+            <span class="skill-item">PC Building</span>
+            <span class="skill-item">Git</span>
+            <span class="skill-item">Tor Browser</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ WORK EXPERIENCE ═══ -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+          Work Experience
+        </div>
+        <h2 class="section-title">Professional Experience</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="timeline fade-in">
+
+        <!-- Security Trainee — Masar -->
+        <div class="timeline-item active">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Security Trainee (Internship)</div>
+              <div class="exp-company">NCSC Masar Training V3 — National Cyber Security Center, Jordan</div>
+            </div>
+            <span class="exp-date">Jul – Aug 2025 · 200 hrs</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Completed a 200-hour intensive cybersecurity training program during university summer semester</li>
+            <li>Executed a full black-box External Network VAPT engagement</li>
+            <li>Identified 9 exploitable vulnerabilities across multiple services (Samba, Apache Solr, WordPress, Grafana)</li>
+            <li>Achieved full root system compromise via SambaCry (CVE-2017-7494) exploitation chain</li>
+            <li>Authored a comprehensive, professional-grade VAPT report with structured findings, PoC evidence, CVSS ratings, and remediation recommendations</li>
+            <li>Utilized industry-standard tools: Nmap, Tenable Nessus, Metasploit, WPScan, Gobuster, Smbclient, Enum4linux</li>
+            <li>Gained practical experience in SOC operations, SIEM (Splunk), web application security, and mobile penetration testing</li>
+            <li>Developed an Integrity Checker tool as a capstone project</li>
+          </ul>
+        </div>
+
+        <!-- Security Trainee — Nashama -->
+        <div class="timeline-item active">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Security Trainee</div>
+              <div class="exp-company">NCSC Nashama Al-Cyber 11 BootCamp — National Cyber Security Center, Jordan</div>
+            </div>
+            <span class="exp-date">In Progress</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Currently enrolled in an advanced cybersecurity bootcamp organized by Jordan's NCSC</li>
+          </ul>
+        </div>
+
+        <!-- Freelance IT -->
+        <div class="timeline-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Freelance IT Support Specialist</div>
+            </div>
+            <span class="exp-date">2024 – Present</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Provided paid technical support services: hardware diagnostics, PC assembly, OS installation (Windows 10/11), and system optimization</li>
+            <li>Consulted on PC component selection based on client requirements and budget</li>
+            <li>Configured peripherals, applied system updates, and performed comprehensive troubleshooting</li>
+            <li>Set up cybersecurity lab environments (Kali Linux, VMs) for peers pursuing cybersecurity studies</li>
+            <li>Resolved diverse issues: network connectivity, OS configuration, driver conflicts, software malfunctions</li>
+            <li>Delivered ongoing technical support and long-term problem resolution for repeat clients</li>
+          </ul>
+        </div>
+
+        <!-- Discord -->
+        <div class="timeline-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Discord Community Manager</div>
+            </div>
+            <span class="exp-date">2022 – Present</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Built and managed multiple Discord communities from scratch, including a primary community of 620+ members</li>
+            <li>Designed and enforced community policies, configured role-based permissions and security settings</li>
+            <li>Integrated automation bots for moderation, engagement tracking, and server management</li>
+            <li>Demonstrated practical skills in access control, policy enforcement, and community governance at scale</li>
+          </ul>
+        </div>
+
+        <!-- Volunteer COVID -->
+        <div class="timeline-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Volunteer — Remote Learning Support (COVID-19)</div>
+            </div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Assisted university teacher by filming educational content, publishing it online, and organizing materials for student accessibility</li>
+            <li>Contributed to continuity of education without compensation, demonstrating initiative</li>
+          </ul>
+        </div>
+
+        <!-- Volunteer IT -->
+        <div class="timeline-item">
+          <div class="exp-header">
+            <div>
+              <div class="exp-role">Volunteer IT Support</div>
+            </div>
+            <span class="exp-date">Ongoing</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Provided pro bono technical assistance to friends, family, and university faculty</li>
+            <li>Performed hardware/software troubleshooting, OS installations, system configurations, and network setup</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECTS ═══ -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+          Projects
+        </div>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- SIEM Grad Project -->
+        <div class="card project-card fade-in">
+          <div class="project-card-header">
+            <div class="project-icon">🔍</div>
+            <div>
+              <div class="project-name">Log File Analysis — Intelligent SIEM Tool</div>
+              <div class="project-context">Graduation Project · Team Leader · Grade: A</div>
+            </div>
+          </div>
+          <ul class="project-desc">
+            <li>Built a lightweight SIEM tool with ML-based anomaly detection (OneClassSVM), forensic investigation dashboard, and multi-format log normalization</li>
+            <li>Full-stack: Python/Flask backend, React.js/Next.js frontend, MongoDB, JWT/RBAC authentication</li>
+          </ul>
+          <div class="tech-tags">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Flask</span>
+            <span class="tech-tag">React.js</span>
+            <span class="tech-tag">MongoDB</span>
+            <span class="tech-tag">Scikit-learn</span>
+          </div>
+        </div>
+
+        <!-- VAPT -->
+        <div class="card project-card fade-in">
+          <div class="project-card-header">
+            <div class="project-icon">🎯</div>
+            <div>
+              <div class="project-name">External Network VAPT Report</div>
+              <div class="project-context">NCSC Masar V3</div>
+            </div>
+          </div>
+          <ul class="project-desc">
+            <li>Conducted a complete black-box penetration test on a live network</li>
+            <li>Discovered and exploited critical vulnerabilities including SambaCry (CVE-2017-7494) achieving root access</li>
+            <li>Produced a professional VAPT report with 9 documented findings across all severity levels</li>
+          </ul>
+          <div class="tech-tags">
+            <span class="tech-tag">Nmap</span>
+            <span class="tech-tag">Nessus</span>
+            <span class="tech-tag">Metasploit</span>
+            <span class="tech-tag">WPScan</span>
+            <span class="tech-tag">Gobuster</span>
+          </div>
+        </div>
+
+        <!-- CyberPocket -->
+        <div class="card project-card fade-in">
+          <div class="project-card-header">
+            <div class="project-icon">📱</div>
+            <div>
+              <div class="project-name">CyberPocket — Cybersecurity Educational App</div>
+              <div class="project-context">Android Application</div>
+            </div>
+          </div>
+          <ul class="project-desc">
+            <li>Engineered a native Android app using Java &amp; XML to educate users on cybersecurity concepts</li>
+            <li>Implemented interactive quizzes, expandable modules, and custom center-crop scaling</li>
+            <li>Integrated Glide for memory-optimized image loading and SharedPreferences for progress tracking</li>
+            <li>Optimized UI/UX with custom Dark Theme and full-screen immersive experience</li>
+          </ul>
+          <div class="tech-tags">
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">Android SDK</span>
+            <span class="tech-tag">XML</span>
+            <span class="tech-tag">Glide</span>
+          </div>
+        </div>
+
+        <!-- E-Commerce Threat Model -->
+        <div class="card project-card fade-in">
+          <div class="project-card-header">
+            <div class="project-icon">🐉</div>
+            <div>
+              <div class="project-name">E-Commerce Threat Model</div>
+              <div class="project-context">OWASP Threat Dragon · STRIDE</div>
+            </div>
+          </div>
+          <ul class="project-desc">
+            <li>Conducted a comprehensive STRIDE-based threat model for a full-stack E-Commerce web application</li>
+            <li>Identified 15+ threats: injection, broken access control, IDOR, payment interception, session weaknesses</li>
+            <li>Assessed severity using CVSS scoring and defined detailed mitigations</li>
+            <li>Produced a formal threat modeling report with data flow diagrams</li>
+          </ul>
+          <div class="tech-tags">
+            <span class="tech-tag">OWASP Threat Dragon</span>
+            <span class="tech-tag">STRIDE</span>
+          </div>
+        </div>
+
+        <!-- Integrity Checker -->
+        <div class="card project-card fade-in">
+          <div class="project-card-header">
+            <div class="project-icon">✅</div>
+            <div>
+              <div class="project-name">Integrity Checker</div>
+              <div class="project-context">NCSC Masar V3 Capstone</div>
+            </div>
+          </div>
+          <ul class="project-desc">
+            <li>Developed a file integrity monitoring tool as part of the NCSC Masar V3 training program</li>
+          </ul>
+        </div>
+
+        <!-- TryHackMe Notes -->
+        <div class="card project-card fade-in">
+          <div class="project-card-header">
+            <div class="project-icon">📝</div>
+            <div>
+              <div class="project-name">TryHackMe — Comprehensive Study Notes</div>
+              <div class="project-context">Ongoing Documentation</div>
+            </div>
+          </div>
+          <ul class="project-desc">
+            <li>Created detailed study notes for every completed TryHackMe room across Pre Security, Cyber Security 101, Web Fundamentals, and SOC Level 1 paths</li>
+          </ul>
+        </div>
+
+        <!-- PicoCTF -->
+        <div class="card project-card fade-in">
+          <div class="project-card-header">
+            <div class="project-icon">🚩</div>
+            <div>
+              <div class="project-name">CTF Participation — PicoCTF</div>
+              <div class="project-context">Capture The Flag</div>
+            </div>
+          </div>
+          <ul class="project-desc">
+            <li>Participated in PicoCTF competitions, solving challenges across various cybersecurity domains</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PRESENTATIONS ═══ -->
+  <section id="presentations">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h20v14H2z"/><line x1="12" y1="17" x2="12" y2="21"/><line x1="8" y1="21" x2="16" y2="21"/></svg>
+          Presentations &amp; Public Speaking
+        </div>
+        <h2 class="section-title">Conference &amp; Academic Talks</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="presentations-grid">
+        <div class="card presentation-card fade-in">
+          <div class="presentation-title">Device Bound Session Credentials (DBSC)</div>
+          <div class="presentation-venue">Al-Balqa Applied University · May 2025 · 14 slides</div>
+          <ul class="presentation-bullets">
+            <li>Emerging W3C web security standard to combat session hijacking</li>
+            <li>Covered TPM architecture, cryptographic session binding, cookie theft prevention</li>
+            <li>Analyzed effectiveness against XSS, MitM, malware-based cookie theft, CSRF</li>
+            <li>Discussed weaknesses: compromised relying parties, TPM vulnerabilities</li>
+          </ul>
+        </div>
+
+        <div class="card presentation-card fade-in">
+          <div class="presentation-title">DHCP Starvation Attack — Attack &amp; Defense</div>
+          <div class="presentation-venue">Cybersecurity 101 Pre-Lab Briefing · 11 slides</div>
+          <ul class="presentation-bullets">
+            <li>DHCP starvation and CIA triad (Availability) relationship</li>
+            <li>Attack mechanics: MAC spoofing, DISCOVER flooding, Rogue DHCP Server</li>
+            <li>Defense layers: Port Security and DHCP Snooping</li>
+            <li>Live practical demo with Kali Linux &amp; Yersinia</li>
+          </ul>
+        </div>
+
+        <div class="card presentation-card fade-in">
+          <div class="presentation-title">ISO 27001 Risk Assessment</div>
+          <div class="presentation-venue">Al-Balqa Applied University · 11 slides</div>
+          <ul class="presentation-bullets">
+            <li>ISO 27001 ISMS risk assessment lifecycle</li>
+            <li>Risk techniques: qualitative, quantitative, hybrid</li>
+            <li>Treatment strategies: avoidance, mitigation, transfer, acceptance</li>
+            <li>Benefits: improved posture, streamlined compliance, stakeholder trust</li>
+          </ul>
+        </div>
+
+        <div class="card presentation-card fade-in">
+          <div class="presentation-title">E-Commerce Threat Model — OWASP Threat Dragon</div>
+          <div class="presentation-venue">Security Analysis Project</div>
+          <ul class="presentation-bullets">
+            <li>Full STRIDE threat model on E-Commerce architecture</li>
+            <li>Identified 15+ threats including injection, broken access control, IDOR</li>
+            <li>Defined mitigations: parameterized queries, CSP headers, RBAC, encryption</li>
+            <li>Professional report with data flow diagrams and risk assessments</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SOFT SKILLS ═══ -->
+  <section id="soft-skills">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          Soft Skills
+        </div>
+        <h2 class="section-title">Professional Competencies</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="soft-skills-grid fade-in">
+        <div class="soft-skill">
+          <span class="soft-skill-icon">🔎</span>
+          <div>
+            <div class="soft-skill-name">Attention to Detail</div>
+            <div class="soft-skill-desc">Meticulous approach to documentation, formatting, and foundational learning</div>
+          </div>
+        </div>
+        <div class="soft-skill">
+          <span class="soft-skill-icon">👥</span>
+          <div>
+            <div class="soft-skill-name">Team Leadership</div>
+            <div class="soft-skill-desc">Led a team of 4 through a full SDLC cybersecurity project to an A grade</div>
+          </div>
+        </div>
+        <div class="soft-skill">
+          <span class="soft-skill-icon">📄</span>
+          <div>
+            <div class="soft-skill-name">Report Writing &amp; Documentation</div>
+            <div class="soft-skill-desc">Professional VAPT reports, structured technical documentation</div>
+          </div>
+        </div>
+        <div class="soft-skill">
+          <span class="soft-skill-icon">🧩</span>
+          <div>
+            <div class="soft-skill-name">Problem-Solving &amp; Troubleshooting</div>
+            <div class="soft-skill-desc">Systematic approach to diagnosing hardware, software, and network issues</div>
+          </div>
+        </div>
+        <div class="soft-skill">
+          <span class="soft-skill-icon">🚀</span>
+          <div>
+            <div class="soft-skill-name">Self-Motivation &amp; Initiative</div>
+            <div class="soft-skill-desc">Self-taught cybersecurity skills beyond university curriculum</div>
+          </div>
+        </div>
+        <div class="soft-skill">
+          <span class="soft-skill-icon">🔬</span>
+          <div>
+            <div class="soft-skill-name">Research Skills</div>
+            <div class="soft-skill-desc">Rapidly identifies and applies new technical information</div>
+          </div>
+        </div>
+        <div class="soft-skill">
+          <span class="soft-skill-icon">📚</span>
+          <div>
+            <div class="soft-skill-name">Continuous Learning</div>
+            <div class="soft-skill-desc">Actively pursuing certifications, training, and hands-on labs</div>
+          </div>
+        </div>
+        <div class="soft-skill">
+          <span class="soft-skill-icon">🗣️</span>
+          <div>
+            <div class="soft-skill-name">Communication &amp; Public Speaking</div>
+            <div class="soft-skill-desc">Delivered technical presentations to academic and professional audiences</div>
+          </div>
+        </div>
+        <div class="soft-skill">
+          <span class="soft-skill-icon">⚡</span>
+          <div>
+            <div class="soft-skill-name">Adaptability &amp; Fast Learning</div>
+            <div class="soft-skill-desc">Quickly acquires new tools, languages, and technical skills</div>
+          </div>
+        </div>
+        <div class="soft-skill">
+          <span class="soft-skill-icon">⏱️</span>
+          <div>
+            <div class="soft-skill-name">Time Management &amp; Pressure</div>
+            <div class="soft-skill-desc">Effective in high-pressure, deadline-driven environments</div>
+          </div>
+        </div>
+        <div class="soft-skill">
+          <span class="soft-skill-icon">🌐</span>
+          <div>
+            <div class="soft-skill-name">Community Management</div>
+            <div class="soft-skill-desc">Building and governing online communities with 620+ members</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ LANGUAGES & INTERESTS ═══ -->
+  <section id="languages">
+    <div class="container">
+      <div class="bottom-grid">
+        <!-- Languages -->
+        <div class="fade-in">
+          <div class="section-header">
+            <div class="section-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+              Languages
+            </div>
+            <h2 class="section-title">Languages</h2>
+            <div class="section-divider"></div>
+          </div>
+          <div class="card" style="padding: 1.5rem;">
+            <div class="lang-item">
+              <span class="lang-name">🇯🇴 Arabic</span>
+              <span class="lang-level">Native</span>
+            </div>
+            <div class="lang-item">
+              <span class="lang-name">🇬🇧 English</span>
+              <span class="lang-level">B2 (Upper-Intermediate)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interests -->
+        <div class="fade-in">
+          <div class="section-header">
+            <div class="section-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              Interests
+            </div>
+            <h2 class="section-title">Interests</h2>
+            <div class="section-divider"></div>
+          </div>
+          <div class="card" style="padding: 1.5rem;">
+            <div class="interest-items">
+              <div class="interest-item">
+                <span>🔔</span>
+                <span><strong>Cybersecurity News &amp; Threat Intelligence</strong> — Actively follows industry developments</span>
+              </div>
+              <div class="interest-item">
+                <span>📺</span>
+                <span><strong>Technology Content</strong> — Engages with technical YouTube channels and communities</span>
+              </div>
+              <div class="interest-item">
+                <span>🚩</span>
+                <span><strong>CTF Competitions</strong> — Participates in PicoCTF to sharpen practical skills</span>
+              </div>
+              <div class="interest-item">
+                <span>🖥️</span>
+                <span><strong>PC Hardware</strong> — Passionate about system building, optimization, and hardware</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-refs">References available upon request.</p>
+      <p class="footer-text">&copy; 2026 Abd Al-Rahman Ziad Jodeh. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
